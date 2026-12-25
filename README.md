@@ -34,3 +34,20 @@ You need Node.js 20 or newer for the small web server and the checks. There is n
 ## What this project taught me
 
 WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+## Live Website
+
+[View My Portfolio](https://310625243246-arch.github.io/workora-multi-page-portfolio/)
+
+## Lighthouse Scores
+
+- Performance: 100
+- Accessibility: 100
+- Best Practices: 96
+- SEO: 100
+
+## Testing
+
+- All 20 automated checks passed.
+- Tested all five pages.
+- Verified project images.
+- Published using GitHub Pages.
